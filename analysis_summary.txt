@@ -1,0 +1,20 @@
+Shrimp Farm Analytics Summary
+============================
+
+Dataset: synthetic_shrimp_farm_analytics_1000.csv
+Rows: 1000
+Columns: 11
+
+Top 3 factors affecting Growth_Rate_percent (absolute Pearson correlation):
+1. Water_Stress_Index: -0.5682 (negative)
+2. Feed_Provided_grams: 0.5207 (positive)
+3. Shrimp_Average_Weight_grams: 0.4842 (positive)
+
+Best pond based on average Pond_Performance_Score:
+- P4 with average score 74.974
+
+Output files generated:
+- correlation_heatmap.png
+- feed_vs_growth_scatter.png
+- wsi_vs_survival_scatter.png
+- pond_performance_ranking.csv

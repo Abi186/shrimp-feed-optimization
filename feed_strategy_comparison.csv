@@ -1,0 +1,4 @@
+Strategy,Avg_Feed_grams_per_record,Total_Feed_kg_1000_records,Estimated_Avg_Growth_Rate_percent,Estimated_Total_Feed_Cost_INR
+Current,155.76,155.76,1.602,12460.99
+Optimized,196.61,196.61,1.859,15728.75
+Change (Optimized - Current),40.85,40.85,0.257,3267.76
