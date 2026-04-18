@@ -76,6 +76,8 @@ This project is a data-driven decision-support system designed to optimize feed 
 6. Final recommendation and explanation are displayed
 
 ---
+## Live Demo
+[Click here to use the app] https://shrimp-feed-optimization-5tquxvzuy2vxpezmy57s7t.streamlit.app/
 
 ## Tech Stack
 
