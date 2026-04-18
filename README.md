@@ -58,6 +58,7 @@ This project is a data-driven decision-support system designed to optimize feed 
 * Feed Efficiency Index (FEI)
 * Water Stress Index (WSI)
 * Explanation of decision
+<img width="1918" height="868" alt="image" src="https://github.com/user-attachments/assets/7979b890-8bb3-42b9-9fc9-a6a146623929" />
 
 ---
 
